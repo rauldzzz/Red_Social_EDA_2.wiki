@@ -355,17 +355,11 @@ Esto permite tomar acciones adecuadas en respuesta a situaciones de error, como 
 
 El enfoque general en el manejo de errores se centra en proporcionar mensajes claros y significativos al usuario, asegurar que el programa no se bloquee ni se comporte de manera inesperada ante situaciones de error y permitir la recuperación oportuna cuando sea posible.
 
-Es importante destacar que el manejo de errores es un aspecto continuo del desarrollo de software y siempre se puede mejorar.
-### Data model design
 En el proyecto, se realizó un diseño cuidadoso del modelo de datos para garantizar una organización eficiente y coherente de la información. Se utilizó un enfoque basado en diagramas de flujo de datos para representar visualmente la estructura y el flujo de los datos dentro del sistema.
 
 El modelo de datos se compone de diferentes entidades y relaciones que reflejan las entidades del mundo real involucradas en el proyecto. Se identificaron las entidades principales, como usuarios, publicaciones, solicitudes de amistad y preferencias de género, y se establecieron las relaciones apropiadas entre ellas.
 
-El diagrama de flujo de datos muestra cómo fluyen los datos entre las diferentes entidades y los procesos del sistema. Esto incluye la captura de datos de entrada, la manipulación y el procesamiento de los datos, y la generación de resultados o acciones correspondientes.
-
 Además, se tuvo en cuenta la eficiencia y el rendimiento al elegir las estructuras de datos adecuadas para cada entidad. Se utilizaron estructuras como listas enlazadas y tablas hash para optimizar la búsqueda y manipulación de datos, garantizando un acceso rápido y eficiente a la información.
-
-En resumen, el diseño del modelo de datos se basó en un enfoque visual y estructurado utilizando diagramas de flujo de datos. Se identificaron las entidades principales y se establecieron relaciones claras entre ellas. Se utilizaron estructuras de datos eficientes para garantizar un rendimiento óptimo del sistema.
 
 
 ### Dataset description and processing
