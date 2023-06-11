@@ -17,7 +17,9 @@ WEB - COMUNIDAD DE CINEFILOS
 
 
 
-Paula Borregón, Karen Cabello, Raúl Diaz, Martin Jarque
+Paula Borregón, Karen Cabello, Raúl Diaz, Martina Jarque
+
+VIDEO: https://youtu.be/6Oqja27Pj-I
 
 11 - 6 - 2023
 
